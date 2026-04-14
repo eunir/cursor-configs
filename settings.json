@@ -1,0 +1,115 @@
+{
+    "workbench.productIconTheme": "a-file-icon-vscode-product-icon-theme",
+    "files.associations": {
+        "*.embeddedhtml": "html",
+        ".env*": "dotenv"
+    },
+    "editor.tokenColorCustomizations": {
+        "textMateRules": [
+            {
+                "scope": "keyword.other.dotenv",
+                "settings": {
+                    "foreground": "#FF000000"
+                }
+            }
+        ]
+    },
+    "editor.fontFamily": "JetBrains Mono",
+    "editor.fontSize": 14,
+    "editor.lineHeight": 23.8,
+    "editor.rulers": [
+        120
+    ],
+    "editor.fontLigatures": true,
+    "terminal.integrated.defaultProfile.windows": "Git Bash",
+    "git.autofetch": true,
+    "git.suggestSmartCommit": false,
+    "files.autoSave": "afterDelay",
+    "editor.stickyScroll.enabled": false,
+    "editor.stickyScroll.scrollWithEditor": false,
+    "explorer.compactFolders": false,
+    "explorer.autoReveal": false,
+    "workbench.editor.enablePreview": false,
+    "workbench.tree.enableStickyScroll": false,
+    "security.promptForLocalFileProtocolHandling": false,
+    "security.workspace.trust.untrustedFiles": "open",
+    "remote.autoForwardPortsSource": "hybrid",
+    "window.title": "${rootName}",
+    "editor.wordSeparators": "`~!@#%^&*()-=+[{]}\\|;:'\",.<>/?",
+    "diffEditor.ignoreTrimWhitespace": true,
+    "gitlens.views.drafts.avatars": false,
+    "gitlens.views.scm.grouped.views": {
+        "commits": false,
+        "branches": false,
+        "remotes": false,
+        "stashes": false,
+        "tags": false,
+        "worktrees": false,
+        "contributors": false,
+        "repositories": false,
+        "searchAndCompare": false,
+        "launchpad": false
+    },
+    "php.executablePath": "/usr/bin/php",
+    "php.version": "8.4",
+    "php.validate.enable": false,
+    "editor.suggestOnTriggerCharacters": false,
+    "editor.parameterHints.enabled": false,
+    "javascript.suggest.enabled": false,
+    "typescript.suggest.enabled": false,
+    "files.watcherExclude": {
+        "**/node_modules/**": true,
+        "**/bootstrap/cache/**": true,
+        "**/public/**": true,
+        "**/.git/objects/**": true,
+        "**/.git/subtree-cache/**": true
+    },
+    "php.problems.exclude": {
+        "**/node_modules/**": true,
+        "**/storage/**": true,
+        "**/.git/**": true,
+        "**/bootstrap/cache/**": true
+    },
+    "workbench.colorTheme": "One Dark Pro Mix",
+    "tabnine.experimentalAutoImports": true,
+    "github.copilot.nextEditSuggestions.enabled": true,
+    "wrap.with.while": {
+        "label": "@while",
+        "description": "@while...@endwhile",
+        "disabled": false,
+        "snippet": "@while (${1:condition}) \n\t$TM_SELECTED_TEXT\n@endwhile$0"
+    },
+    "editor.language.colorizedBracketPairs": [],
+    "window.openFilesInNewWindow": "on",
+    "window.openFoldersInNewWindow": "on",
+    "wrap.with.unless": {
+        "label": "@unless",
+        "description": "@unless...@endunless",
+        "disabled": false,
+        "snippet": "@unless ($1) \n\t$TM_SELECTED_TEXT\n@endunless$0"
+    },
+    "workbench.iconTheme": "material-icon-theme",
+    "editor.codeActionsOnSave": {},
+    "intelephense.completion.insertUseDeclaration": true,
+    "diffEditor.codeLens": true,
+    "php-docblocker.varDescription": "",
+    "editor.formatOnSave": true,
+    "git.mergeEditor": true,
+    "merge-conflict.autoNavigateNextConflict.enabled": true,
+    "diffEditor.renderSideBySide": true,
+    "mergeEditor.diffAlgorithm": "smart", // deixa mais preciso
+    "mergeEditor.showBase": true,
+    "[php]": {
+        "editor.defaultFormatter": "bmewburn.vscode-intelephense-client"
+    },
+    "gitlens.views.tags.branches.layout": "list",
+    "gitlens.ai.model": "gitkraken",
+    "gitlens.ai.gitkraken.model": "gemini:gemini-2.0-flash", // mostra versão base
+    "css.styleSheets": [
+        "https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" // Replace with your Bootstrap version
+    ],
+    "intelephense.environment.phpVersion": "8.4.0",
+    "gitlens.views.remotes.branches.layout": "list",
+    "chatgpt.localeOverride": "pt-BR",
+    "window.commandCenter": true
+}
